@@ -1,0 +1,20 @@
+{
+  "alpha_max": 1.0,
+  "history_scale": 50,
+  "selection_metric": "validation NDCG@10",
+  "alpha_grid": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "like_threshold": 4.0,
+  "backend": "surprise_svd"
+}

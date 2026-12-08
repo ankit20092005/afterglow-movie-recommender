@@ -1,0 +1,36 @@
+name: afterglow
+services:
+  api:
+    build:
+      context: .
+      args:
+        COLLABORATIVE_BACKEND: ${COLLABORATIVE_BACKEND:-auto}
+    image: afterglow:local
+    init: true
+    ports:
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    environment:
+      SERVICE_ROLE: api
+      PORT: "8000"
+      # Browsers cannot resolve the internal Compose hostname "api".
+      API_PUBLIC_URL: ${API_PUBLIC_URL:-http://localhost:8000}
+      API_CORS_ORIGINS: http://localhost:${APP_PORT:-8501},http://127.0.0.1:${APP_PORT:-8501}
+    volumes:
+      - visitor-data:/app/data/interim
+    restart: unless-stopped
+  app:
+    image: afterglow:local
+    pull_policy: never
+    init: true
+    ports:
+      - "127.0.0.1:${APP_PORT:-8501}:8501"
+    environment:
+      SERVICE_ROLE: app
+      PORT: "8501"
+      MOVIE_API_URL: http://api:8000
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  visitor-data:

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybrid-movie-recommender"
+version = "0.1.0"
+description = "Hybrid movie recommendations with temporal evaluation, FastAPI and Streamlit"
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+
+[project.scripts]
+movie-data = "movie_recommender.pipeline:main"
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements-runtime.txt"]}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+movie_recommender = ["resources/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+

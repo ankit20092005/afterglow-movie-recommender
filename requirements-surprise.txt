@@ -1,0 +1,3 @@
+# Install AFTER requirements.txt. If this fails, the sparse SVD backend still works.
+scikit-surprise>=1.1.4,<2
+

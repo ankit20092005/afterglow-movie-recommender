@@ -1,0 +1,32 @@
+# Both plans are explicit; no paid database or persistent disk is provisioned.
+services:
+  - type: web
+    name: afterglow-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: SERVICE_ROLE
+        value: api
+      - key: API_PUBLIC_URL
+        fromService:
+          type: web
+          name: afterglow-api
+          envVarKey: RENDER_EXTERNAL_URL
+      - key: API_CORS_ORIGINS
+        sync: false
+  - type: web
+    name: afterglow-app
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: SERVICE_ROLE
+        value: app
+      - key: MOVIE_API_URL
+        fromService:
+          type: web
+          name: afterglow-api
+          envVarKey: RENDER_EXTERNAL_URL

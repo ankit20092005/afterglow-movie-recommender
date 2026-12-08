@@ -1,0 +1,23 @@
+# Secrets and user feedback must never enter the build context.
+.env
+.env.*
+!.env.example
+**/*.pem
+**/*.key
+**/*.sqlite3
+**/*.db
+.git
+.venv
+**/__pycache__
+**/*.pyc
+**/*.egg-info
+.pytest_cache
+.ruff_cache
+data
+models
+notebooks
+reports/website
+reports/evaluation/splits
+build
+dist
+docs

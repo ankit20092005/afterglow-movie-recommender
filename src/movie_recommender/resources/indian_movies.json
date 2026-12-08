@@ -1,0 +1,1238 @@
+[
+  {
+    "seed_id": 10000001,
+    "title": "3 Idiots",
+    "year": 2009,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "director": [
+      "Rajkumar Hirani"
+    ],
+    "cast": [
+      "Aamir Khan",
+      "R. Madhavan",
+      "Sharman Joshi",
+      "Kareena Kapoor",
+      "Boman Irani"
+    ],
+    "aliases": [],
+    "imdb_id": "1187043",
+    "source_url": "https://en.wikipedia.org/wiki/3_Idiots",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000002,
+    "title": "Dangal",
+    "year": 2016,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Nitesh Tiwari"
+    ],
+    "cast": [
+      "Aamir Khan",
+      "Sakshi Tanwar",
+      "Fatima Sana Shaikh",
+      "Zaira Wasim",
+      "Sanya Malhotra"
+    ],
+    "aliases": [],
+    "imdb_id": "5074352",
+    "source_url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000003,
+    "title": "Lagaan",
+    "year": 2001,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Drama",
+      "Musical"
+    ],
+    "director": [
+      "Ashutosh Gowariker"
+    ],
+    "cast": [
+      "Aamir Khan",
+      "Gracy Singh",
+      "Rachel Shelley",
+      "Paul Blackthorne"
+    ],
+    "aliases": [
+      "Lagaan: Once Upon a Time in India"
+    ],
+    "imdb_id": "0169102",
+    "source_url": "https://en.wikipedia.org/wiki/Lagaan",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000004,
+    "title": "Taare Zameen Par",
+    "year": 2007,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Aamir Khan"
+    ],
+    "cast": [
+      "Darsheel Safary",
+      "Aamir Khan",
+      "Tisca Chopra",
+      "Vipin Sharma",
+      "Tanay Chheda"
+    ],
+    "aliases": [
+      "Like Stars on Earth"
+    ],
+    "imdb_id": "0986264",
+    "source_url": "https://en.wikipedia.org/wiki/Taare_Zameen_Par",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000005,
+    "title": "Dilwale Dulhania Le Jayenge",
+    "year": 1995,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "director": [
+      "Aditya Chopra"
+    ],
+    "cast": [
+      "Shah Rukh Khan",
+      "Kajol"
+    ],
+    "aliases": [
+      "DDLJ"
+    ],
+    "imdb_id": "0112870",
+    "source_url": "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000006,
+    "title": "Kuch Kuch Hota Hai",
+    "year": 1998,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Romance",
+      "Comedy",
+      "Drama"
+    ],
+    "director": [
+      "Karan Johar"
+    ],
+    "cast": [
+      "Shah Rukh Khan",
+      "Kajol",
+      "Rani Mukerji",
+      "Salman Khan",
+      "Sana Saeed"
+    ],
+    "aliases": [],
+    "imdb_id": "0172684",
+    "source_url": "https://en.wikipedia.org/wiki/Kuch_Kuch_Hota_Hai",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000007,
+    "title": "Kabhi Khushi Kabhie Gham",
+    "year": 2001,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "director": [
+      "Karan Johar"
+    ],
+    "cast": [
+      "Amitabh Bachchan",
+      "Jaya Bachchan",
+      "Shah Rukh Khan",
+      "Kajol",
+      "Hrithik Roshan"
+    ],
+    "aliases": [],
+    "imdb_id": "0248126",
+    "source_url": "https://en.wikipedia.org/wiki/Kabhi_Khushi_Kabhie_Gham...",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000008,
+    "title": "Kal Ho Naa Ho",
+    "year": 2003,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Comedy"
+    ],
+    "director": [
+      "Nikhil Advani"
+    ],
+    "cast": [
+      "Shah Rukh Khan",
+      "Saif Ali Khan",
+      "Preity Zinta",
+      "Jaya Bachchan"
+    ],
+    "aliases": [],
+    "imdb_id": "0347304",
+    "source_url": "https://en.wikipedia.org/wiki/Kal_Ho_Naa_Ho",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000009,
+    "title": "Swades",
+    "year": 2004,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Ashutosh Gowariker"
+    ],
+    "cast": [
+      "Shah Rukh Khan",
+      "Gayatri Joshi",
+      "Kishori Ballal"
+    ],
+    "aliases": [],
+    "imdb_id": "0367110",
+    "source_url": "https://en.wikipedia.org/wiki/Swades",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000010,
+    "title": "Rang De Basanti",
+    "year": 2006,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Rakeysh Omprakash Mehra"
+    ],
+    "cast": [
+      "Aamir Khan",
+      "Siddharth",
+      "Sharman Joshi",
+      "Kunal Kapoor",
+      "Atul Kulkarni"
+    ],
+    "aliases": [],
+    "imdb_id": "0405508",
+    "source_url": "https://en.wikipedia.org/wiki/Rang_De_Basanti",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000011,
+    "title": "Chak De! India",
+    "year": 2007,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Shimit Amin"
+    ],
+    "cast": [
+      "Shah Rukh Khan"
+    ],
+    "aliases": [],
+    "imdb_id": "0871510",
+    "source_url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000012,
+    "title": "Zindagi Na Milegi Dobara",
+    "year": 2011,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama"
+    ],
+    "director": [
+      "Zoya Akhtar"
+    ],
+    "cast": [
+      "Hrithik Roshan",
+      "Abhay Deol",
+      "Farhan Akhtar",
+      "Katrina Kaif",
+      "Kalki Koechlin"
+    ],
+    "aliases": [],
+    "imdb_id": "1562872",
+    "source_url": "https://en.wikipedia.org/wiki/Zindagi_Na_Milegi_Dobara",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000013,
+    "title": "Barfi!",
+    "year": 2012,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Romance",
+      "Comedy",
+      "Drama"
+    ],
+    "director": [
+      "Anurag Basu"
+    ],
+    "cast": [
+      "Ranbir Kapoor",
+      "Priyanka Chopra",
+      "Ileana D'Cruz"
+    ],
+    "aliases": [],
+    "imdb_id": "2082197",
+    "source_url": "https://en.wikipedia.org/wiki/Barfi!",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000014,
+    "title": "Queen",
+    "year": 2013,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "director": [
+      "Vikas Bahl"
+    ],
+    "cast": [
+      "Kangana Ranaut",
+      "Rajkummar Rao",
+      "Lisa Haydon"
+    ],
+    "aliases": [],
+    "imdb_id": "3322420",
+    "source_url": "https://en.wikipedia.org/wiki/Queen_(2013_film)",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000015,
+    "title": "Kahaani",
+    "year": 2012,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "director": [
+      "Sujoy Ghosh"
+    ],
+    "cast": [
+      "Vidya Balan",
+      "Parambrata Chatterjee",
+      "Nawazuddin Siddiqui",
+      "Indraneil Sengupta",
+      "Saswata Chatterjee"
+    ],
+    "aliases": [],
+    "imdb_id": "1821480",
+    "source_url": "https://en.wikipedia.org/wiki/Kahaani",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000016,
+    "title": "Piku",
+    "year": 2015,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "director": [
+      "Shoojit Sircar"
+    ],
+    "cast": [
+      "Deepika Padukone",
+      "Amitabh Bachchan",
+      "Irrfan Khan",
+      "Jishu Sengupta",
+      "Mousumi Chatterjee"
+    ],
+    "aliases": [],
+    "imdb_id": "3767372",
+    "source_url": "https://en.wikipedia.org/wiki/Piku",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000017,
+    "title": "The Lunchbox",
+    "year": 2013,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "director": [
+      "Ritesh Batra"
+    ],
+    "cast": [
+      "Irrfan Khan",
+      "Nimrat Kaur",
+      "Bharti Achrekar",
+      "Nakul Vaid",
+      "Nawazuddin Siddiqui"
+    ],
+    "aliases": [],
+    "imdb_id": "2350496",
+    "source_url": "https://en.wikipedia.org/wiki/The_Lunchbox",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000018,
+    "title": "Bajrangi Bhaijaan",
+    "year": 2015,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama"
+    ],
+    "director": [
+      "Kabir Khan"
+    ],
+    "cast": [
+      "Salman Khan",
+      "Harshaali Malhotra",
+      "Kareena Kapoor Khan",
+      "Nawazuddin Siddiqui"
+    ],
+    "aliases": [],
+    "imdb_id": "3863552",
+    "source_url": "https://en.wikipedia.org/wiki/Bajrangi_Bhaijaan",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000019,
+    "title": "Andhadhun",
+    "year": 2018,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "director": [
+      "Sriram Raghavan"
+    ],
+    "cast": [
+      "Tabu",
+      "Ayushmann Khurrana",
+      "Radhika Apte",
+      "Anil Dhawan"
+    ],
+    "aliases": [],
+    "imdb_id": "8108198",
+    "source_url": "https://en.wikipedia.org/wiki/Andhadhun",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000020,
+    "title": "Gully Boy",
+    "year": 2019,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Drama",
+      "Musical"
+    ],
+    "director": [
+      "Zoya Akhtar"
+    ],
+    "cast": [
+      "Ranveer Singh",
+      "Alia Bhatt",
+      "Siddhant Chaturvedi",
+      "Vijay Varma"
+    ],
+    "aliases": [],
+    "imdb_id": "2395469",
+    "source_url": "https://en.wikipedia.org/wiki/Gully_Boy",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000021,
+    "title": "Drishyam",
+    "year": 2015,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "director": [
+      "Nishikant Kamat"
+    ],
+    "cast": [
+      "Ajay Devgn",
+      "Tabu",
+      "Shriya Saran",
+      "Ishita Dutta",
+      "Mrunal Jadhav"
+    ],
+    "aliases": [],
+    "imdb_id": "4430212",
+    "source_url": "https://en.wikipedia.org/wiki/Drishyam_(2015_film)",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000022,
+    "title": "Sholay",
+    "year": 1975,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "director": [
+      "Ramesh Sippy"
+    ],
+    "cast": [
+      "Dharmendra",
+      "Sanjeev Kumar",
+      "Hema Malini",
+      "Amitabh Bachchan",
+      "Jaya Bhaduri"
+    ],
+    "aliases": [],
+    "imdb_id": "0073707",
+    "source_url": "https://en.wikipedia.org/wiki/Sholay",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000023,
+    "title": "Dil Chahta Hai",
+    "year": 2001,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "director": [
+      "Farhan Akhtar"
+    ],
+    "cast": [
+      "Aamir Khan",
+      "Saif Ali Khan",
+      "Akshaye Khanna",
+      "Preity Zinta",
+      "Sonali Kulkarni"
+    ],
+    "aliases": [],
+    "imdb_id": "0292490",
+    "source_url": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000024,
+    "title": "12th Fail",
+    "year": 2023,
+    "cinema": "bollywood",
+    "language": "hi",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Vidhu Vinod Chopra"
+    ],
+    "cast": [
+      "Vikrant Massey",
+      "Medha Shankr",
+      "Anant Joshi",
+      "Anshumaan Pushkar",
+      "Priyanshu Chatterjee"
+    ],
+    "aliases": [],
+    "imdb_id": "23849204",
+    "source_url": "https://en.wikipedia.org/wiki/12th_Fail",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000025,
+    "title": "Pather Panchali",
+    "year": 1955,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Satyajit Ray"
+    ],
+    "cast": [
+      "Subir Banerjee",
+      "Kanu Banerjee",
+      "Karuna Banerjee",
+      "Uma Dasgupta",
+      "Chunibala Devi"
+    ],
+    "aliases": [
+      "Song of the Little Road",
+      "পথের পাঁচালী"
+    ],
+    "imdb_id": "0048473",
+    "source_url": "https://en.wikipedia.org/wiki/Pather_Panchali",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000026,
+    "title": "Aparajito",
+    "year": 1956,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Satyajit Ray"
+    ],
+    "cast": [
+      "Pinaki Sengupta",
+      "Kanu Banerjee",
+      "Karuna Banerjee",
+      "Smaran Ghosal",
+      "Ramani Ranjan Sengupta"
+    ],
+    "aliases": [
+      "The Unvanquished",
+      "অপরাজিত"
+    ],
+    "imdb_id": "0048956",
+    "source_url": "https://en.wikipedia.org/wiki/Aparajito",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000027,
+    "title": "Apur Sansar",
+    "year": 1959,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Satyajit Ray"
+    ],
+    "cast": [
+      "Soumitra Chatterjee",
+      "Sharmila Tagore",
+      "Alok Chakravarty",
+      "Swapan Mukherjee"
+    ],
+    "aliases": [
+      "The World of Apu",
+      "অপুর সংসার"
+    ],
+    "imdb_id": "0052572",
+    "source_url": "https://en.wikipedia.org/wiki/Apur_Sansar",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000028,
+    "title": "Charulata",
+    "year": 1964,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "director": [
+      "Satyajit Ray"
+    ],
+    "cast": [
+      "Soumitra Chatterjee",
+      "Madhabi Mukherjee",
+      "Shailen Mukherjee",
+      "Shyamal Ghoshal",
+      "Gitali Roy"
+    ],
+    "aliases": [
+      "চারুলতা"
+    ],
+    "imdb_id": "0057935",
+    "source_url": "https://en.wikipedia.org/wiki/Charulata",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000029,
+    "title": "Nayak",
+    "year": 1966,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Satyajit Ray"
+    ],
+    "cast": [
+      "Uttam Kumar",
+      "Sharmila Tagore"
+    ],
+    "aliases": [
+      "The Hero",
+      "নায়ক",
+      "নায়ক"
+    ],
+    "imdb_id": "0060742",
+    "source_url": "https://en.wikipedia.org/wiki/Nayak_(1966_film)",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000030,
+    "title": "Jalsaghar",
+    "year": 1958,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Drama",
+      "Musical"
+    ],
+    "director": [
+      "Satyajit Ray"
+    ],
+    "cast": [
+      "Chhabi Biswas",
+      "Padma Devi",
+      "Pinaki Sengupta",
+      "Gangapada Basu",
+      "Tulsi Lahiri"
+    ],
+    "aliases": [
+      "The Music Room",
+      "জলসাঘর"
+    ],
+    "imdb_id": "0051792",
+    "source_url": "https://en.wikipedia.org/wiki/Jalsaghar",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000031,
+    "title": "Mahanagar",
+    "year": 1963,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Satyajit Ray"
+    ],
+    "cast": [
+      "Anil Chatterjee",
+      "Madhabi Mukherjee",
+      "Haradhan Bannerjee",
+      "Haren Chatterjee",
+      "Vicky Redwood"
+    ],
+    "aliases": [
+      "The Big City",
+      "মহানগর"
+    ],
+    "imdb_id": "0057277",
+    "source_url": "https://en.wikipedia.org/wiki/Mahanagar",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000032,
+    "title": "Meghe Dhaka Tara",
+    "year": 1960,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Ritwik Ghatak"
+    ],
+    "cast": [
+      "Supriya Choudhury",
+      "Anil Chatterjee",
+      "Niranjan Ray",
+      "Gita Ghatak",
+      "Bijon Bhattacharya"
+    ],
+    "aliases": [
+      "The Cloud-Capped Star",
+      "মেঘে ঢাকা তারা"
+    ],
+    "imdb_id": "0054073",
+    "source_url": "https://en.wikipedia.org/wiki/Meghe_Dhaka_Tara_(1960_film)",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000033,
+    "title": "Sonar Kella",
+    "year": 1974,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Adventure",
+      "Mystery"
+    ],
+    "director": [
+      "Satyajit Ray"
+    ],
+    "cast": [
+      "Soumitra Chatterjee",
+      "Santosh Dutta",
+      "Siddartha Chatterjee",
+      "Kushal Chakraborty"
+    ],
+    "aliases": [
+      "The Golden Fortress",
+      "সোনার কেল্লা"
+    ],
+    "imdb_id": "0072190",
+    "source_url": "https://en.wikipedia.org/wiki/Sonar_Kella_(film)",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000034,
+    "title": "Goopy Gyne Bagha Byne",
+    "year": 1969,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Musical"
+    ],
+    "director": [
+      "Satyajit Ray"
+    ],
+    "cast": [
+      "Tapen Chatterjee",
+      "Rabi Ghosh",
+      "Santosh Dutta",
+      "Harindranath Chattopadhyay",
+      "Jahor Roy"
+    ],
+    "aliases": [
+      "গুপী গাইন বাঘা বাইন"
+    ],
+    "imdb_id": "0063023",
+    "source_url": "https://en.wikipedia.org/wiki/Goopy_Gyne_Bagha_Byne",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000035,
+    "title": "Hirak Rajar Deshe",
+    "year": 1980,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Musical"
+    ],
+    "director": [
+      "Satyajit Ray"
+    ],
+    "cast": [
+      "Tapen Chatterjee",
+      "Rabi Ghosh",
+      "Utpal Dutt",
+      "Soumitra Chatterjee",
+      "Santosh Dutta"
+    ],
+    "aliases": [
+      "হীরক রাজার দেশে"
+    ],
+    "imdb_id": "0080856",
+    "source_url": "https://en.wikipedia.org/wiki/Hirak_Rajar_Deshe",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000036,
+    "title": "Chokher Bali",
+    "year": 2003,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "director": [
+      "Rituparno Ghosh"
+    ],
+    "cast": [
+      "Aishwarya Rai",
+      "Raima Sen",
+      "Prosenjit Chatterjee",
+      "Tota Roy Chowdhury",
+      "Lily Chakravarty"
+    ],
+    "aliases": [
+      "চোখের বালি"
+    ],
+    "imdb_id": "0366304",
+    "source_url": "https://en.wikipedia.org/wiki/Chokher_Bali_(2003_film)",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000037,
+    "title": "Autograph",
+    "year": 2010,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Srijit Mukherji"
+    ],
+    "cast": [
+      "Prosenjit Chatterjee",
+      "Nandana Sen",
+      "Indraneil Sengupta"
+    ],
+    "aliases": [
+      "অটোগ্রাফ"
+    ],
+    "imdb_id": "1611004",
+    "source_url": "https://en.wikipedia.org/wiki/Autograph_(2010_film)",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000038,
+    "title": "Baishe Srabon",
+    "year": 2011,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "director": [
+      "Srijit Mukherji"
+    ],
+    "cast": [
+      "Prosenjit Chatterjee",
+      "Parambrata Chatterjee",
+      "Raima Sen",
+      "Abir Chatterjee",
+      "Gautam Ghose"
+    ],
+    "aliases": [
+      "22 Srabon",
+      "Baishey Srabon",
+      "বাইশে শ্রাবণ"
+    ],
+    "imdb_id": "2075108",
+    "source_url": "https://en.wikipedia.org/wiki/Baishe_Srabon",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000039,
+    "title": "Hemlock Society",
+    "year": 2012,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "director": [
+      "Srijit Mukherji"
+    ],
+    "cast": [
+      "Koel Mallick",
+      "Parambrata Chatterjee",
+      "Dipankar De",
+      "Roopa Ganguly",
+      "Saheb Chatterjee"
+    ],
+    "aliases": [],
+    "imdb_id": "",
+    "source_url": "https://en.wikipedia.org/wiki/Hemlock_Society_(film)",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000040,
+    "title": "Bhooter Bhabishyat",
+    "year": 2012,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "director": [
+      "Anik Dutta"
+    ],
+    "cast": [
+      "Sabyasachi Chakrabarty",
+      "Parambrata Chatterjee",
+      "Paran Bandopadhyay",
+      "Swastika Mukherjee",
+      "Sumit Samaddar"
+    ],
+    "aliases": [
+      "ভূতের ভবিষ্যৎ"
+    ],
+    "imdb_id": "2351177",
+    "source_url": "https://en.wikipedia.org/wiki/Bhooter_Bhabishyat",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000041,
+    "title": "Chotushkone",
+    "year": 2014,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "director": [
+      "Srijit Mukherji"
+    ],
+    "cast": [
+      "Aparna Sen",
+      "Chiranjeet Chakraborty",
+      "Goutam Ghose",
+      "Parambrata Chatterjee",
+      "Payel Sarkar"
+    ],
+    "aliases": [
+      "চতুষ্কোণ"
+    ],
+    "imdb_id": "4115752",
+    "source_url": "https://en.wikipedia.org/wiki/Chotushkone",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000042,
+    "title": "Belaseshe",
+    "year": 2015,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Nandita Roy",
+      "Shiboprosad Mukherjee"
+    ],
+    "cast": [
+      "Soumitra Chatterjee",
+      "Swatilekha Sengupta",
+      "Rituparna Sengupta",
+      "Aparajita Auddy",
+      "Monami Ghosh"
+    ],
+    "aliases": [
+      "Bela Seshe",
+      "বেলাশেষে"
+    ],
+    "imdb_id": "4658770",
+    "source_url": "https://en.wikipedia.org/wiki/Bela_Seshe",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000043,
+    "title": "Praktan",
+    "year": 2016,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "director": [
+      "Nandita Roy",
+      "Shiboprosad Mukherjee"
+    ],
+    "cast": [
+      "Prosenjit Chatterjee",
+      "Rituparna Sengupta",
+      "Soumitra Chatterjee",
+      "Aparajita Adhya",
+      "Sabitri Chatterjee"
+    ],
+    "aliases": [
+      "প্রাক্তন"
+    ],
+    "imdb_id": "5784350",
+    "source_url": "https://en.wikipedia.org/wiki/Praktan",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000044,
+    "title": "Rajkahini",
+    "year": 2015,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Srijit Mukherji"
+    ],
+    "cast": [
+      "Rituparna Sengupta",
+      "Saswata Chatterjee",
+      "Kaushik Sen",
+      "Jaya Ahsan",
+      "Jisshu Sengupta"
+    ],
+    "aliases": [
+      "রাজকাহিনী"
+    ],
+    "imdb_id": "4948632",
+    "source_url": "https://en.wikipedia.org/wiki/Rajkahini",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000045,
+    "title": "Bishorjan",
+    "year": 2017,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "director": [
+      "Kaushik Ganguly"
+    ],
+    "cast": [
+      "Abir Chatterjee",
+      "Jaya Ahsan",
+      "Kaushik Ganguly",
+      "Lama Halder"
+    ],
+    "aliases": [
+      "বিসর্জন"
+    ],
+    "imdb_id": "6361260",
+    "source_url": "https://en.wikipedia.org/wiki/Bishorjan",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000046,
+    "title": "Uma",
+    "year": 2018,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Srijit Mukherji"
+    ],
+    "cast": [
+      "Jisshu Sengupta",
+      "Sara Sengupta",
+      "Anjan Dutt",
+      "Srabanti Chatterjee",
+      "Sayantika Banerjee"
+    ],
+    "aliases": [
+      "উমা"
+    ],
+    "imdb_id": "8033428",
+    "source_url": "https://en.wikipedia.org/wiki/Uma_(2018_film)",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000047,
+    "title": "Vinci Da",
+    "year": 2019,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "director": [
+      "Srijit Mukherji"
+    ],
+    "cast": [
+      "Rudranil Ghosh",
+      "Ritwik Chakraborty",
+      "Anirban Bhattacharya",
+      "Sohini Sarkar",
+      "Bharat Kaul"
+    ],
+    "aliases": [
+      "ভিঞ্চি দা"
+    ],
+    "imdb_id": "10217550",
+    "source_url": "https://en.wikipedia.org/wiki/Vinci_Da",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "seed_id": 10000048,
+    "title": "Generation Aami",
+    "year": 2018,
+    "cinema": "bengali",
+    "language": "bn",
+    "genres": [
+      "Drama"
+    ],
+    "director": [
+      "Mainak Bhaumik"
+    ],
+    "cast": [
+      "Rwitobroto Mukherjee",
+      "Sauraseni Maitra",
+      "Aparajita Auddy",
+      "Shantilal Mukherjee"
+    ],
+    "aliases": [
+      "Generation Ami",
+      "জেনারেশন আমি"
+    ],
+    "imdb_id": "9389802",
+    "source_url": "https://en.wikipedia.org/wiki/Generation_Ami",
+    "verified_on": "2026-12-08"
+  }
+]

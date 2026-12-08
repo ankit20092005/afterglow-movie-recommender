@@ -1,0 +1,20 @@
+# Core data and modeling stack. Surprise is optional: see requirements-surprise.txt.
+numpy>=1.26,<3
+pandas>=2.2,<3
+scipy>=1.12,<2
+scikit-learn>=1.5,<2
+joblib>=1.4,<2
+requests>=2.32,<3
+python-dotenv>=1.0,<2
+tqdm>=4.66,<5
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+jupyterlab>=4.2,<5
+nbconvert>=7.16,<8
+ipykernel>=6.29,<8
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+streamlit>=1.51,<2
+pytest>=8,<10
+httpx>=0.27,<1
+
